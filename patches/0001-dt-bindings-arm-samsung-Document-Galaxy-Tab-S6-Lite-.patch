@@ -1,0 +1,35 @@
+From 46832439669dad70589327f5a84fa8cf886b0359 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sat, 19 Dec 2026 13:54:31 +0700
+Subject: [PATCH 1/3] dt-bindings: arm: samsung: Document Galaxy Tab S6 Lite
+ (gta4xl) board
+
+Add the Exynos9610 based Samsung Galaxy Tab S6 Lite (SM-P610/SM-P615),
+codename gta4xl, to the Samsung boards binding.
+
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_014dfqZGt55UHTS2LWCjWpYQ
+---
+ .../devicetree/bindings/arm/samsung/samsung-boards.yaml     | 6 ++++++
+ 1 file changed, 6 insertions(+)
+
+diff --git a/Documentation/devicetree/bindings/arm/samsung/samsung-boards.yaml b/Documentation/devicetree/bindings/arm/samsung/samsung-boards.yaml
+index db19a686f..97d65c213 100644
+--- a/Documentation/devicetree/bindings/arm/samsung/samsung-boards.yaml
++++ b/Documentation/devicetree/bindings/arm/samsung/samsung-boards.yaml
+@@ -248,6 +248,12 @@ properties:
+               - samsung,dreamlte                # Samsung Galaxy S8 (SM-G950F)
+           - const: samsung,exynos8895
+ 
++      - description: Exynos9610 based boards
++        items:
++          - enum:
++              - samsung,gta4xl                  # Samsung Galaxy Tab S6 Lite (SM-P610/SM-P615)
++          - const: samsung,exynos9610
++
+       - description: Exynos9810 based boards
+         items:
+           - enum:
+-- 
+2.43.0
+
